@@ -4,7 +4,3 @@ ros_namespace: primebot_q1
 ros:
   robot_domain_id: 0
   core_domain_id: 42
-
-vision_capture:
-  rtsp_url: "rtsp://127.0.0.1:2554/live_head_monocular_centra"
-  default_video_seconds: 5
